@@ -1,0 +1,63 @@
+# Rust
+/target/
+**/target/
+Cargo.lock
+!core/Cargo.lock
+
+# Logs and runtime artifacts
+*.log
+*.jsonl
+core/logs/
+core/axion_events.jsonl
+core/axion_errors.log
+core/axion_audit_telemetry.jsonl
+core/axion_ghost_cache.json
+core/axion_noisy_targets.json
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.seed
+*.mnemonic
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Build artifacts
+*.exe
+*.dll
+*.pdb
+*.ptx
+*.obj
+*.lib
+*.exp
+
+# Node / JS helper tooling
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Temporary / local notes
+*.tmp
+*.bak
+build_error.txt
+cargo_error.txt
+transacion.txt
+bytecode.txt
+bytecode.meta.json
+deployed_contract.json
